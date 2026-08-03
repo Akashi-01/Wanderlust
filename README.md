@@ -1,38 +1,71 @@
-🌍 Wanderlust – Full Stack Travel Listing Web App
+# 🌍 Wanderlust – Full Stack Travel Listing Web App
 
-Wanderlust is a full stack travel listing web application where users can explore, create, review, and manage vacation listings such as villas, apartments, and unique stays. The platform allows travelers to discover destinations and hosts to share their properties.
-This project is inspired by modern travel platforms and demonstrates the use of full stack web development using Node.js, Express, MongoDB, and EJS.
+Wanderlust is a full-stack travel listing platform where users can browse, create, review, and manage vacation listings such as villas, apartments, and unique stays. Travelers can explore destinations, and hosts can share their own properties.
 
-🚀 Features
+## Features
 
-🏡 Browse travel listings from different locations
-➕ Add new listings with images, price, and description
-✏️ Edit or update existing listings
-❌ Delete listings
-👤 User authentication (Signup/Login/Logout)
-⭐ Add reviews and ratings for listings
-📍 Location based listing display
-🖼 Image upload support
-⚠️ Error handling and validation
+- Browse travel listings from multiple locations
+- Add, edit, and delete listings with images, price, and description
+- User authentication (Signup / Login / Logout)
+- Add reviews and ratings for listings
+- Location-based listing display with map integration
+- Image upload support via Cloudinary
+- Server-side validation and centralized error handling
 
-🛠 Tech Stack
-=> Frontend
-HTML5
-CSS3
-Bootstrap
-EJS (Embedded JavaScript Templates)
+## Tech Stack
 
-=> Backend
-Node.js
-Express.js
+**Frontend:** HTML5, CSS3, Bootstrap, EJS (Embedded JavaScript Templates)
 
-=> Database
-MongoDB
-Mongoose
+**Backend:** Node.js, Express.js
 
-=> Other Tools
-Passport.js (Authentication)
-Cloudinary (Image Storage)
-Multer (File Uploads)
-Express Session
-Connect Flash
+**Database:** MongoDB, Mongoose
+
+**Other Tools:**
+- Passport.js — Authentication
+- Cloudinary & Multer — Image upload and storage
+- Express Session & Connect Mongo — Session management
+- Connect Flash — Flash messaging
+- Joi — Input validation
+- MapTiler SDK — Map and location display
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js (v22.18.0 or later recommended)
+- MongoDB Atlas account (or a local MongoDB instance)
+- Cloudinary account (for image uploads)
+- MapTiler API key (for maps)
+
+### Installation
+
+```bash
+git clone https://github.com/Akashi-01/Wanderlust.git
+cd Wanderlust
+npm install
+```
+
+### Environment Variables
+
+Create a `.env` file in the root directory and add the following:
+
+```
+ATLASDB_URL=your_mongodb_connection_string
+SECRET=your_session_secret
+CLOUD_NAME=your_cloudinary_cloud_name
+CLOUD_API_KEY=your_cloudinary_api_key
+CLOUD_API_SECRET=your_cloudinary_api_secret
+MAP_TOKEN=your_maptiler_api_key
+```
+
+### Running the App
+
+```bash
+node app.js
+```
+
+The server will start on `http://localhost:8080`.
+
+## License
+
+This project is intended for educational and portfolio purposes.
